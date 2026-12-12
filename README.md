@@ -57,6 +57,8 @@ To create a new skill, simply run:
     *   Scans session work and appends a bulleted summary to `WORK_LOG.md`.
 *   [**List Features**](./list_features/SKILL.md) (`/list_features`)
     *   Generates a comprehensive, prompt-based feature list for recreating the app.
+*   [**Report to Leadership**](./report_to_leadership/SKILL.md) (`/report_to_leadership`)
+    *   Drafts concise, outcome-first leadership updates using a 3-sentence structure, problem-plus-solution framing, and a direct ask.
 
 ### Development Actions
 *   [**Software Architecture**](./software_architecture/SKILL.md) (`/software_architecture`)
